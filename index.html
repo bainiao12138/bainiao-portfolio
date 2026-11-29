@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="BaiNiao’s UX/UI design portfolio.">
+  <meta name="theme-color" content="#0b0e13">
+  <title>BaiNiao · UX/UI Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="editorial.css?v=profile-reveal-line-spacing">
+  <link rel="stylesheet" href="project-folder.css?v=card-numbers-lighter-shade">
+  <script defer src="content.js?v=profile-three-lines"></script>
+  <script defer src="main.js?v=profile-character-reveal"></script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true"><span>BaiNiao</span><i></i></div>
+  <header class="bar"><a class="mark" href="#top" data-brand>BaiNiao</a></header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="visual" id="visual">
+        <img id="hero-image" class="blur" alt="" fetchpriority="high">
+        <img id="focus-image" class="sharp" alt="">
+        <video id="hero-video" class="blur motion-layer" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <canvas id="focus-video" class="sharp motion-layer" aria-hidden="true"></canvas>
+        <button class="focus" id="focus" type="button" aria-label="Move the focus window with the pointer, touch, or arrow keys"></button>
+      </div>
+      <p id="hero-description" lang="zh-CN"></p><h1 id="hero-title"></h1>
+    </section>
+    <section class="profile section" id="about" lang="zh-CN" aria-label="关于我">
+      <figure class="reveal" id="profile-portrait">
+        <div class="profile-portrait-card"><img id="profile-image" alt="" loading="lazy"></div>
+      </figure>
+      <p class="profile-intro" id="profile-intro"></p>
+      <div class="profile-copy reveal"><p id="bio"></p><ul class="profile-skills" id="profile-skills" aria-label="设计技能"></ul></div>
+    </section>
+    <section class="about section" id="experience-section">
+      <div class="experience-media" aria-hidden="true">
+        <img class="experience-backdrop" id="experience-image" alt="" loading="lazy">
+      </div>
+      <header class="section-head reveal"><div><p class="eyebrow">SELECTED EXPERIENCE</p><h2>Personal<br> Experience</h2></div></header>
+      <div class="experience-column reveal" lang="zh-CN">
+        <div id="experience" class="experience"></div>
+        <address class="experience-contact" aria-label="联系方式">
+          <span class="experience-contact-wechat"><span class="experience-contact-icon" role="img" aria-label="微信"></span>BaiNiao-12138</span>
+          <span class="experience-contact-phone"><span class="experience-contact-icon" role="img" aria-label="电话"></span>+86 18125113077</span>
+        </address>
+      </div>
+    </section>
+    <section class="folder-finale section" id="project-finale" lang="zh-CN" aria-label="全部项目">
+      <div class="folder-backdrop" aria-hidden="true"></div>
+      <div class="folder-stage" id="folder-stage">
+        <button type="button" class="folder-cover" id="folder-cover" aria-label="项目文件夹" aria-expanded="false" aria-controls="folder-cards">
+          <span class="folder-pocket" aria-hidden="true"></span>
+          <span class="folder-label"><span class="folder-closed-label">BaiNiao / PROJECTS</span><span class="folder-open-label">收起文件夹</span></span>
+        </button>
+        <div class="folder-cards" id="folder-cards" inert></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="project-dialog" lang="zh-CN" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">项目详情</span><button class="pill" id="close" type="button">关闭</button></div><article id="project-detail"></article></dialog>
+  <noscript>Enable JavaScript to view this interactive portfolio.</noscript>
+</body>
+</html>
